@@ -1,0 +1,14 @@
+*.sqlite*
+*.db*
+*.class
+*.jar
+*.iml
+.idea/
+.vscode/
+out/
+build/
+target/
+*.html
+.env*
+*.log
+.DS_Store
